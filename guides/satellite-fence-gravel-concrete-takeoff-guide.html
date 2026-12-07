@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Satellite Fence, Gravel &amp; Concrete Takeoff Formulas Guide</title>
+  <meta name="description" content="Contractor formulas for satellite lot measurement: subtracting house cutouts, calculating fence posts &amp; bags, gravel/asphalt tonnage, and ready-mix concrete.">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <link rel="canonical" href="https://paycyl-hq.github.io/plotspan-support/guides/satellite-fence-gravel-concrete-takeoff-guide.html">
+  <link rel="icon" type="image/svg+xml" href="../icon.svg">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Satellite Fence, Gravel, Asphalt &amp; Concrete Takeoff Guide">
+  <meta property="og:description" content="Field formulas used by PlotSpan to convert WGS84 satellite polygons and cutouts into fence posts, gravel tons, ready-mix concrete, and sod pallets.">
+  <meta property="og:url" content="https://paycyl-hq.github.io/plotspan-support/guides/satellite-fence-gravel-concrete-takeoff-guide.html">
+  <meta property="og:image" content="https://paycyl-hq.github.io/plotspan-support/icon.svg">
+  <meta name="twitter:card" content="summary">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "HowTo", "name": "How to Measure a Lot on Satellite Maps and Calculate Fence, Gravel, Concrete & Sod Material Takeoffs", "description": "Step-by-step field estimating workflow for subtracting building cutouts from satellite polygons and converting net area or linear footage into fence posts, gravel tonnage, ready-mix concrete, and sod rolls.", "step": [{"@type": "HowToStep", "position": 1, "name": "Trace the outer boundary or linear run", "text": "Search the jobsite address on hybrid satellite maps and drop corner vertices using a 2.5x Offset Magnifier Loupe in Area mode (for slabs, lawns, gravel, snow) or Linear mode (for open fence lines)."}, {"@type": "HowToStep", "position": 2, "name": "Subtract non-workable building cutouts", "text": "Switch to Cutout mode and trace house roofs, detached garages, or pools so net workable area equals gross polygon area minus interior cutouts."}, {"@type": "HowToStep", "position": 3, "name": "Apply trade depth, spacing, and waste formulas", "text": "Select Fence, Gravel/Asphalt, Concrete, Sod, or Snow calculators, enter post spacing or slab/base thickness plus a 5%–10% waste allowance, and export a branded US Letter or A4 Client Quote PDF."}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do you convert square footage and depth into gravel or crushed limestone tons?", "acceptedAnswer": {"@type": "Answer", "text": "Multiply net area (sq ft) by depth (ft) and divide by 27 to get cubic yards, then multiply by material bulk density (typically ~1.40 US tons per cubic yard for crushed limestone or ~2.02 US tons per cubic yard for hot-mix asphalt) and add 5%–10% compaction/waste allowance."}}, {"@type": "Question", "name": "How many 80 lb concrete bags equal 1 cubic yard?", "acceptedAnswer": {"@type": "Answer", "text": "One 80 lb bag of premix concrete yields approximately 0.60 cubic feet, so 1 cubic yard (27 cubic feet) requires 45 bags of 80 lb concrete (or 60 bags of 60 lb concrete) before waste allowance."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Paycyl HQ", "item": "https://paycyl-hq.github.io/"}, {"@type": "ListItem", "position": 2, "name": "PlotSpan Support", "item": "https://paycyl-hq.github.io/plotspan-support/"}, {"@type": "ListItem", "position": 3, "name": "Satellite Material Takeoff Guide", "item": "https://paycyl-hq.github.io/plotspan-support/guides/satellite-fence-gravel-concrete-takeoff-guide.html"}]}]}</script>
+  <style>
+:root {
+  --bg: #070E1A;
+  --surface: #0F1A2C;
+  --card: #132238;
+  --ink: #F1F5F9;
+  --muted: #94A3B8;
+  --emerald: #10B981;
+  --emerald-soft: rgba(16, 185, 129, 0.14);
+  --amber: #F59E0B;
+  --border: #1E324D;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, Helvetica, Arial, sans-serif;
+  background: radial-gradient(circle at top right, #0E2338 0%, var(--bg) 52%);
+  color: var(--ink);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+.wrap { max-width: 960px; margin: 0 auto; padding: 28px 20px 76px; }
+.topbar {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: 12px; padding-bottom: 18px; margin-bottom: 28px; border-bottom: 1px solid var(--border);
+  font-size: 14px;
+}
+.brand-link { display: inline-flex; align-items: center; gap: 10px; color: var(--ink); text-decoration: none; font-weight: 700; }
+.brand-link img { width: 30px; height: 30px; border-radius: 8px; }
+.topbar nav { display: flex; flex-wrap: wrap; gap: 14px; }
+.topbar nav a { color: var(--muted); text-decoration: none; font-weight: 600; transition: color .15s; }
+.topbar nav a:hover, .topbar nav a.active { color: var(--emerald); }
+.pill {
+  display: inline-block; padding: 5px 13px; border-radius: 999px;
+  background: var(--emerald-soft); color: #34D399; border: 1px solid rgba(52, 211, 153, 0.28);
+  font-size: 12px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase;
+}
+h1 { font-size: clamp(28px, 4.4vw, 44px); line-height: 1.14; margin: 14px 0 14px; letter-spacing: -0.02em; color: #FFFFFF; }
+h2 { font-size: clamp(21px, 2.8vw, 26px); margin: 44px 0 14px; color: #FFFFFF; letter-spacing: -0.01em; }
+h3 { font-size: 17px; margin: 0 0 8px; color: #FFFFFF; }
+.lead { color: #CBD5E1; font-size: 17px; max-width: 68ch; margin: 0 0 22px; }
+p, li { color: var(--muted); font-size: 15.5px; }
+strong { color: #E2E8F0; }
+a { color: #34D399; }
+.cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; }
+.btn {
+  display: inline-flex; align-items: center; gap: 8px; padding: 12px 20px;
+  border-radius: 12px; font-weight: 700; font-size: 14.5px; text-decoration: none; transition: transform .12s, opacity .12s;
+}
+.btn:hover { opacity: 0.94; transform: translateY(-1px); }
+.btn-primary { background: linear-gradient(135deg, #10B981, #059669); color: #04130E; }
+.btn-secondary { background: var(--surface); color: var(--ink); border: 1px solid var(--border); }
+.hero-card {
+  background: linear-gradient(180deg, rgba(19, 34, 56, 0.9), rgba(15, 26, 44, 0.92));
+  border: 1px solid var(--border); border-radius: 22px; padding: 34px 30px;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.28);
+}
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin-top: 16px; }
+.card {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 22px;
+}
+.card-link { text-decoration: none; display: block; transition: border-color .15s; }
+.card-link:hover { border-color: var(--emerald); }
+.kpi-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin-top: 22px; }
+.kpi { background: rgba(7, 14, 26, 0.65); border: 1px solid var(--border); border-radius: 14px; padding: 14px 16px; }
+.kpi .val { font-size: 20px; font-weight: 800; color: #34D399; }
+.kpi .lbl { font-size: 12.5px; color: var(--muted); margin-top: 2px; }
+.tbl-wrap { overflow-x: auto; background: var(--surface); border: 1px solid var(--border); border-radius: 16px; margin-top: 16px; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th, td { padding: 13px 15px; text-align: left; border-bottom: 1px solid var(--border); vertical-align: top; }
+th { color: #34D399; font-weight: 700; background: rgba(7, 14, 26, 0.5); white-space: nowrap; }
+td { color: #CBD5E1; }
+tr:last-child td { border-bottom: none; }
+.ok { color: #34D399; font-weight: 700; }
+.warn { color: #FBBF24; font-weight: 600; }
+details {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 14px;
+  padding: 15px 18px; margin-bottom: 11px;
+}
+summary { font-weight: 700; cursor: pointer; color: #F8FAFC; font-size: 15.5px; }
+details p { margin: 10px 0 0; }
+.legal-box {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 18px;
+  padding: 26px 26px; margin-top: 16px;
+}
+.notice-banner {
+  background: rgba(245, 158, 11, 0.09); border: 1px solid rgba(245, 158, 11, 0.35);
+  border-radius: 14px; padding: 16px 18px; color: #FDE68A; font-size: 14.5px; margin-top: 16px;
+}
+code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  background: rgba(7, 14, 26, 0.75); color: #6EE7B7; padding: 2px 6px; border-radius: 6px; font-size: 13.5px;
+}
+footer {
+  margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--border);
+  color: var(--muted); font-size: 13.5px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 14px;
+}
+footer a { color: #CBD5E1; text-decoration: none; margin-right: 14px; }
+footer a:hover { color: #34D399; }
+@media (max-width: 560px) {
+  .hero-card, .legal-box { padding: 22px 18px; }
+}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <a class="brand-link" href="../index.html">
+        <img src="../icon.svg" alt="PlotSpan Icon">
+        <span>← PlotSpan Hub</span>
+      </a>
+      <nav aria-label="Guide navigation">
+        <a href="../marketing.html">Product Overview</a>
+        <a href="./plotspan-vs-areamap-vs-planimeter.html">Comparison</a>
+        <a href="./satellite-fence-gravel-concrete-takeoff-guide.html" class="active">Takeoff Guide</a>
+        <a href="../index.html#privacy">Privacy</a>
+      </nav>
+    </div>
+
+    <article class="hero-card">
+      <span class="pill">Contractor Estimating Reference · PlotSpan Engineering</span>
+      <h1>Satellite Material Takeoff Guide: Net Area, Fence Posts, Gravel Tonnage &amp; Concrete Volume</h1>
+      <p class="lead">Accurate remote bidding requires two steps that generic map apps skip: subtracting non-workable building footprints first, and applying real bulk-density, bag-yield, and waste rounding rules. Below are the exact field formulas automated inside <strong>PlotSpan</strong>.</p>
+    </article>
+
+    <section>
+      <h2>1. Net Workable Area (Building &amp; Pool Cutout Subtraction)</h2>
+      <div class="card">
+        <p>When quoting lawn sod, gravel surfacing, or seasonal snow clearing on a residential parcel, bidding gross lot acreage overstates materials by 15%–35%. Trace the outer boundary first, then trace roofs, pools, or detached garages as <strong>Cutouts</strong>:</p>
+        <p><code>Net Workable Area = max(0, Gross Geodesic Polygon Area − Σ Interior Cutout Areas)</code></p>
+        <p>Example: A <code>9,976 sq ft</code> (<code>0.229 acre</code>) residential lot minus a <code>1,252 sq ft</code> house footprint yields <strong><code>8,724 sq ft</code></strong> (<code>810.5 m²</code>) of true net workable area.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>2. Fence Posts, Rails, Pickets &amp; Concrete Bags</h2>
+      <div class="card">
+        <p>Subtract walk-gate and drive-gate widths from total linear run before computing bay sections, while classifying terminal posts (corners, ends, and gate posts) separately from intermediate line posts:</p>
+        <ul>
+          <li><strong>Net Fence Run:</strong> <code>Total Linear Run − Σ(Walk Gate Widths + Drive Gate Widths)</code></li>
+          <li><strong>Bays / Sections:</strong> <code>ceil(Net Fence Run ÷ Post Spacing)</code> (e.g., 8 ft or 2.4 m spacing)</li>
+          <li><strong>Rails &amp; Pickets:</strong> <code>Bays × Rails per Bay (2 or 3)</code>; pickets computed from <code>Net Fence Run ÷ (Picket Width + Picket Gap)</code> plus waste %.</li>
+          <li><strong>Footing Concrete:</strong> <code>Total Posts × Bags per Post × (1 + Waste %)</code> rounded up to whole bags.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>3. Gravel, Mulch, Topsoil &amp; Hot-Mix Asphalt Tonnage</h2>
+      <div class="tbl-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Material Preset</th>
+              <th>Typical Bulk Density (Metric)</th>
+              <th>Typical Bulk Density (US)</th>
+              <th>Common Field Use</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Crushed Limestone</strong></td><td>~1.66 t / m³</td><td>~1.40 US tons / yd³</td><td>Driveway base, paver sub-base</td></tr>
+            <tr><td><strong>Pea Gravel / River Rock</strong></td><td>~1.60–1.68 t / m³</td><td>~1.35–1.42 US tons / yd³</td><td>Drainage trenches, decorative beds</td></tr>
+            <tr><td><strong>Sand / Screened Topsoil</strong></td><td>~1.28–1.60 t / m³</td><td>~1.08–1.35 US tons / yd³</td><td>Grading, lawn leveling, paver bedding</td></tr>
+            <tr><td><strong>Hardwood Bark Mulch</strong></td><td>~0.36 t / m³</td><td>~0.30 US tons / yd³</td><td>Landscape beds (often ordered by yd³ or 2 ft³ bags)</td></tr>
+            <tr><td><strong>Hot-Mix Asphalt</strong></td><td>~2.40 t / m³</td><td>~2.02 US tons / yd³</td><td>Driveway &amp; parking lot paving courses</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2>4. Concrete Slab Ready-Mix &amp; Bag Equivalents</h2>
+      <div class="card">
+        <p>Batch plants dispatch ready-mix trucks in quarter-yard or quarter-meter increments. PlotSpan computes <code>Volume × (1 + Waste %)</code> and rounds Ready-Mix orders up to the next <strong><code>0.25 yd³</code></strong> (or <strong><code>0.25 m³</code></strong>), while displaying premix bag equivalents side-by-side (<code>~45 × 80 lb bags</code> or <code>~60 × 60 lb bags</code> per yd³; <code>~80–84 × 25 kg bags</code> per m³) for smaller pads and post footings.</p>
+      </div>
+    </section>
+
+    <div class="notice-banner">
+      <strong>Field Verification Reminder:</strong> Always confirm ground slope, compaction factor, and local frost-line footing depth on-site before placing material orders. Satellite estimates are not a legal land survey.
+    </div>
+
+    <footer>
+      <div>
+        <a href="https://paycyl-hq.github.io/">Paycyl HQ</a>
+        <a href="../marketing.html">PlotSpan Overview</a>
+        <a href="./plotspan-vs-areamap-vs-planimeter.html">2026 App Comparison</a>
+        <a href="../index.html">Support &amp; Privacy</a>
+      </div>
+      <div>&copy; 2026 Paycyl HQ · <a href="mailto:abonnenapp@gmail.com">abonnenapp@gmail.com</a></div>
+    </footer>
+  </div>
+</body>
+</html>

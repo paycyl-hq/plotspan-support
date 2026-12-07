@@ -1,0 +1,35 @@
+# PlotSpan: Field Area Measure — Official Product, Support & Technical Documentation
+
+> Local-first iOS & iPadOS satellite property measurement, 5-trade contractor material takeoff, and branded Client Quote PDF generator by Paycyl HQ. Zero accounts, zero ads, 100% on-device storage.
+
+Publisher: Paycyl HQ (https://paycyl-hq.github.io/)
+Support & Privacy Hub: https://paycyl-hq.github.io/plotspan-support/
+Product Overview: https://paycyl-hq.github.io/plotspan-support/marketing.html
+2026 iOS App Comparison: https://paycyl-hq.github.io/plotspan-support/guides/plotspan-vs-areamap-vs-planimeter.html
+Contractor Material Takeoff Formulas Guide: https://paycyl-hq.github.io/plotspan-support/guides/satellite-fence-gravel-concrete-takeoff-guide.html
+Support Email: abonnenapp@gmail.com
+Bundle ID: com.paycylhq.plotspan
+Version: 1.0.0 (iOS 17.0+, iPhone & iPad)
+Categories: Utilities (Primary), Business (Secondary)
+Updated: 2026-12-07
+
+## Core Capabilities (v1.0.0)
+- **WGS84 Geodesic Satellite Drawing:** Search any global street address or decimal lat/lon coordinates on Apple Maps hybrid satellite imagery. Measure closed polygons (`Area`), open fence/trench runs (`Linear`), and subtract houses, pools, or garages (`Cutout`) for true net workable area.
+- **2.5x Offset Magnifier Loupe:** Floating magnified reticle positioned above the user's fingertip for pinpoint corner placement, paired with live edge-length badges and 50-step Undo/Redo.
+- **5 Built-In Contractor Material Calculators:**
+  1. **Fence & Gates:** Corner, end, gate, and line posts, post spacing, height, 2 or 3 rails, pickets and gap, walk & drive gates, concrete bags per post, waste %, material + labor pricing.
+  2. **Gravel, Mulch, Topsoil & Hot-Mix Asphalt:** Depth in inches or cm with 7 density presets (Crushed Limestone, Pea Gravel, River Rock, Sand, Topsoil, Hardwood Mulch, Hot-Mix Asphalt), outputting cubic yards/m³, US tons/metric tonnes, and bag counts.
+  3. **Concrete Slab & Driveway:** Slab thickness and waste %, outputting Ready-Mix cubic yards/m³ (rounded up to 0.25 increments) plus 80 lb, 60 lb, and 25 kg premix bag counts.
+  4. **Lawn Sod & Grass Seed:** 10 sq ft / 1 m² sod rolls, 450 sq ft pallets, grass seed in lb/kg, and cost.
+  5. **Snow Removal & Mowing Service:** Per-sq-ft/m² rate, minimum visit fee, optional salt/de-icer add-on, per-visit and seasonal contract totals.
+- **Branded Client Quote PDFs:** Export US Letter or A4 Quote PDFs featuring company logo, contact & tax info, labeled satellite map diagram, itemized breakdown, markup/tax, and client signature line.
+- **Regional Units & 18 Languages:** Instant 1-tap switching across `sq ft`, `acres`, `m²`, `ha`, `dönüm`, `坪`, and `평`. Localized across 18 App Store languages (`en-US, en-GB, en-CA, en-AU, de-DE, fr-FR, fr-CA, es-ES, es-MX, pt-BR, ja, ko, zh-Hans, zh-Hant, ru, ar-SA, tr, vi`).
+
+## Pricing & Access Model
+- **Free Tier (No Sign-Up Required):** 1 active saved project, 1 building cutout zone, full access to all 5 on-screen trade calculators, and watermarked Quote PDF preview with zero ads.
+- **PlotSpan Pro:** Available via Monthly subscription, Yearly subscription (with 7-day free trial), or one-time Lifetime purchase. Unlocks unlimited saved projects, up to 50 cutouts per project, saved unit-price presets, clean unwatermarked Quote PDFs, and CSV, GeoJSON, and KML export (alongside `.plotspan` JSON backups).
+
+## Privacy & Scope Boundaries
+- **Privacy:** Zero user accounts, zero third-party ad SDKs or trackers (no IDFA), 100% local on-device project storage (`SwiftData`). Satellite map tiles and address search use Apple MapKit over an internet connection; anonymous subscription entitlement validation uses RevenueCat.
+- **Important Legal Scope:** Satellite measurements and material quantities are estimates for field planning and quoting—not a licensed legal land or cadastral survey, and PlotSpan v1.0.0 uses satellite pin placement rather than background GPS field-walking.
+- **Terms of Use:** Apple Standard EULA (https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)

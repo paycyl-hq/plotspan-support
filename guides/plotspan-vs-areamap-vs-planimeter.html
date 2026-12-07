@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PlotSpan vs AreaMap vs Planimeter (2026 iOS Comparison)</title>
+  <meta name="description" content="2026 iOS comparison of PlotSpan, AreaMap, Planimeter, and GPS Fields Area Measure across building cutouts, fence &amp; concrete takeoffs, Quote PDFs, and privacy.">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <link rel="canonical" href="https://paycyl-hq.github.io/plotspan-support/guides/plotspan-vs-areamap-vs-planimeter.html">
+  <link rel="icon" type="image/svg+xml" href="../icon.svg">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="PlotSpan vs AreaMap vs Planimeter vs GPS Fields Area Measure (2026)">
+  <meta property="og:description" content="Compare iOS satellite lot measurement apps on building cutout subtraction, 5-trade material calculators, branded Client Quote PDFs, and local-first privacy.">
+  <meta property="og:url" content="https://paycyl-hq.github.io/plotspan-support/guides/plotspan-vs-areamap-vs-planimeter.html">
+  <meta property="og:image" content="https://paycyl-hq.github.io/plotspan-support/icon.svg">
+  <meta name="twitter:card" content="summary">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "PlotSpan vs. AreaMap vs. Planimeter vs. GPS Fields Area Measure (2026 iOS Comparison)", "description": "Objective 2026 feature, privacy, unit support, and contractor quoting comparison across iOS satellite land and area measurement apps.", "datePublished": "2026-12-07", "dateModified": "2026-12-07", "author": {"@type": "Organization", "name": "Paycyl HQ", "url": "https://paycyl-hq.github.io/"}, "publisher": {"@type": "Organization", "name": "Paycyl HQ", "url": "https://paycyl-hq.github.io/"}, "mainEntityOfPage": "https://paycyl-hq.github.io/plotspan-support/guides/plotspan-vs-areamap-vs-planimeter.html"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Which iOS satellite area measurement app generates contractor material quotes and branded PDFs?", "acceptedAnswer": {"@type": "Answer", "text": "PlotSpan is purpose-built to convert satellite area, linear fence runs, and building cutouts directly into 5 trade material takeoffs (Fence & Gates, Gravel/Mulch/Topsoil/Asphalt, Concrete Slab, Lawn Sod & Seed, and Snow Removal & Mowing) and export branded US Letter or A4 Client Quote PDFs on-device."}}, {"@type": "Question", "name": "When should you use a parcel-line GIS viewer vs. PlotSpan?", "acceptedAnswer": {"@type": "Answer", "text": "If you only need US county tax-assessor parcel overlays for hunting or property research, US-only GIS viewers display public parcel records. If you are a contractor or property owner anywhere in the world who needs to subtract house/pool cutouts, calculate posts, cubic yards, tonnage, bags, and send a branded Client Quote PDF without ads or forced accounts, PlotSpan is built for that workflow."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Paycyl HQ", "item": "https://paycyl-hq.github.io/"}, {"@type": "ListItem", "position": 2, "name": "PlotSpan Support", "item": "https://paycyl-hq.github.io/plotspan-support/"}, {"@type": "ListItem", "position": 3, "name": "2026 iOS Comparison", "item": "https://paycyl-hq.github.io/plotspan-support/guides/plotspan-vs-areamap-vs-planimeter.html"}]}]}</script>
+  <style>
+:root {
+  --bg: #070E1A;
+  --surface: #0F1A2C;
+  --card: #132238;
+  --ink: #F1F5F9;
+  --muted: #94A3B8;
+  --emerald: #10B981;
+  --emerald-soft: rgba(16, 185, 129, 0.14);
+  --amber: #F59E0B;
+  --border: #1E324D;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, Helvetica, Arial, sans-serif;
+  background: radial-gradient(circle at top right, #0E2338 0%, var(--bg) 52%);
+  color: var(--ink);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+.wrap { max-width: 960px; margin: 0 auto; padding: 28px 20px 76px; }
+.topbar {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: 12px; padding-bottom: 18px; margin-bottom: 28px; border-bottom: 1px solid var(--border);
+  font-size: 14px;
+}
+.brand-link { display: inline-flex; align-items: center; gap: 10px; color: var(--ink); text-decoration: none; font-weight: 700; }
+.brand-link img { width: 30px; height: 30px; border-radius: 8px; }
+.topbar nav { display: flex; flex-wrap: wrap; gap: 14px; }
+.topbar nav a { color: var(--muted); text-decoration: none; font-weight: 600; transition: color .15s; }
+.topbar nav a:hover, .topbar nav a.active { color: var(--emerald); }
+.pill {
+  display: inline-block; padding: 5px 13px; border-radius: 999px;
+  background: var(--emerald-soft); color: #34D399; border: 1px solid rgba(52, 211, 153, 0.28);
+  font-size: 12px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase;
+}
+h1 { font-size: clamp(28px, 4.4vw, 44px); line-height: 1.14; margin: 14px 0 14px; letter-spacing: -0.02em; color: #FFFFFF; }
+h2 { font-size: clamp(21px, 2.8vw, 26px); margin: 44px 0 14px; color: #FFFFFF; letter-spacing: -0.01em; }
+h3 { font-size: 17px; margin: 0 0 8px; color: #FFFFFF; }
+.lead { color: #CBD5E1; font-size: 17px; max-width: 68ch; margin: 0 0 22px; }
+p, li { color: var(--muted); font-size: 15.5px; }
+strong { color: #E2E8F0; }
+a { color: #34D399; }
+.cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; }
+.btn {
+  display: inline-flex; align-items: center; gap: 8px; padding: 12px 20px;
+  border-radius: 12px; font-weight: 700; font-size: 14.5px; text-decoration: none; transition: transform .12s, opacity .12s;
+}
+.btn:hover { opacity: 0.94; transform: translateY(-1px); }
+.btn-primary { background: linear-gradient(135deg, #10B981, #059669); color: #04130E; }
+.btn-secondary { background: var(--surface); color: var(--ink); border: 1px solid var(--border); }
+.hero-card {
+  background: linear-gradient(180deg, rgba(19, 34, 56, 0.9), rgba(15, 26, 44, 0.92));
+  border: 1px solid var(--border); border-radius: 22px; padding: 34px 30px;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.28);
+}
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin-top: 16px; }
+.card {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 22px;
+}
+.card-link { text-decoration: none; display: block; transition: border-color .15s; }
+.card-link:hover { border-color: var(--emerald); }
+.kpi-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin-top: 22px; }
+.kpi { background: rgba(7, 14, 26, 0.65); border: 1px solid var(--border); border-radius: 14px; padding: 14px 16px; }
+.kpi .val { font-size: 20px; font-weight: 800; color: #34D399; }
+.kpi .lbl { font-size: 12.5px; color: var(--muted); margin-top: 2px; }
+.tbl-wrap { overflow-x: auto; background: var(--surface); border: 1px solid var(--border); border-radius: 16px; margin-top: 16px; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th, td { padding: 13px 15px; text-align: left; border-bottom: 1px solid var(--border); vertical-align: top; }
+th { color: #34D399; font-weight: 700; background: rgba(7, 14, 26, 0.5); white-space: nowrap; }
+td { color: #CBD5E1; }
+tr:last-child td { border-bottom: none; }
+.ok { color: #34D399; font-weight: 700; }
+.warn { color: #FBBF24; font-weight: 600; }
+details {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 14px;
+  padding: 15px 18px; margin-bottom: 11px;
+}
+summary { font-weight: 700; cursor: pointer; color: #F8FAFC; font-size: 15.5px; }
+details p { margin: 10px 0 0; }
+.legal-box {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 18px;
+  padding: 26px 26px; margin-top: 16px;
+}
+.notice-banner {
+  background: rgba(245, 158, 11, 0.09); border: 1px solid rgba(245, 158, 11, 0.35);
+  border-radius: 14px; padding: 16px 18px; color: #FDE68A; font-size: 14.5px; margin-top: 16px;
+}
+code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  background: rgba(7, 14, 26, 0.75); color: #6EE7B7; padding: 2px 6px; border-radius: 6px; font-size: 13.5px;
+}
+footer {
+  margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--border);
+  color: var(--muted); font-size: 13.5px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 14px;
+}
+footer a { color: #CBD5E1; text-decoration: none; margin-right: 14px; }
+footer a:hover { color: #34D399; }
+@media (max-width: 560px) {
+  .hero-card, .legal-box { padding: 22px 18px; }
+}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <a class="brand-link" href="../index.html">
+        <img src="../icon.svg" alt="PlotSpan Icon">
+        <span>← PlotSpan Hub</span>
+      </a>
+      <nav aria-label="Guide navigation">
+        <a href="../marketing.html">Product Overview</a>
+        <a href="./plotspan-vs-areamap-vs-planimeter.html" class="active">Comparison</a>
+        <a href="./satellite-fence-gravel-concrete-takeoff-guide.html">Takeoff Guide</a>
+        <a href="../index.html#privacy">Privacy</a>
+      </nav>
+    </div>
+
+    <article class="hero-card">
+      <span class="pill">2026 Buyer &amp; Contractor Guide · Updated Dec 7, 2026</span>
+      <h1>PlotSpan vs. AreaMap vs. Planimeter vs. GPS Fields Area Measure</h1>
+      <p class="lead">Most iPhone map-measuring tools fall into two buckets: general polygon sketchers that output raw square footage, or agricultural GPS trackers covered in banner ads. <strong>PlotSpan</strong> closes the contractor gap by turning satellite polygons and building cutouts directly into itemized material takeoffs and branded Client Quote PDFs.</p>
+    </article>
+
+    <section>
+      <h2>Side-by-Side Feature Matrix (iOS, 2026)</h2>
+      <div class="tbl-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Capability</th>
+              <th>PlotSpan (v1.0.0)</th>
+              <th>AreaMap</th>
+              <th>Planimeter</th>
+              <th>GPS Fields Area Measure</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Satellite Polygon &amp; Linear Drawing</strong></td>
+              <td class="ok">Yes (WGS84 Geodesic)</td>
+              <td>Yes</td>
+              <td>Yes</td>
+              <td>Yes</td>
+            </tr>
+            <tr>
+              <td><strong>2.5x Offset Magnifier Loupe</strong></td>
+              <td class="ok">Yes (Above Fingertip)</td>
+              <td>Crosshair Target</td>
+              <td>Magnifier Pin</td>
+              <td>Manual Pin Drag</td>
+            </tr>
+            <tr>
+              <td><strong>Building / Pool Cutout Subtraction</strong></td>
+              <td class="ok">Yes (Dedicated Cutout Mode)</td>
+              <td>No Dedicated Net-Takeoff Cutout</td>
+              <td>No</td>
+              <td>No</td>
+            </tr>
+            <tr>
+              <td><strong>5 Built-In Material Calculators</strong><br><span style="font-size:12px;color:var(--muted);">Fence, Gravel/Asphalt, Concrete, Sod, Snow</span></td>
+              <td class="ok">All 5 Built In</td>
+              <td>No Material Takeoff Engine</td>
+              <td>No</td>
+              <td>No</td>
+            </tr>
+            <tr>
+              <td><strong>Branded Client Quote PDF (Logo + Signature)</strong></td>
+              <td class="ok">US Letter &amp; A4 On-Device PDF</td>
+              <td>Map Snapshot Export Only</td>
+              <td>Basic Coordinate Report</td>
+              <td>No Client Quote PDF</td>
+            </tr>
+            <tr>
+              <td><strong>100% Ad-Free (Including Free Tier)</strong></td>
+              <td class="ok">Zero Ads / Zero Trackers</td>
+              <td>Paywall / Subscription</td>
+              <td>Paid / IAP</td>
+              <td class="warn">Ad-Supported Free Tier</td>
+            </tr>
+            <tr>
+              <td><strong>Zero Forced Account &amp; Local Storage</strong></td>
+              <td class="ok">100% On-Device SwiftData</td>
+              <td>Local / iCloud</td>
+              <td>Local</td>
+              <td>Cloud Account Optional</td>
+            </tr>
+            <tr>
+              <td><strong>Global Regional Units &amp; 18 Languages</strong></td>
+              <td class="ok">sq ft, acres, m², ha, dönüm, 坪, 평</td>
+              <td>Primarily US Imperial / Metric</td>
+              <td>Imperial &amp; Metric</td>
+              <td>Multi-Language (Partial)</td>
+            </tr>
+            <tr>
+              <td><strong>One-Time Lifetime Purchase Option</strong></td>
+              <td class="ok">Yes (Monthly, Yearly &amp; Lifetime)</td>
+              <td>Weekly / Annual Subscription</td>
+              <td>Paid + Subscription</td>
+              <td>Subscription</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2>Which Tool Fits Your Workflow?</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Choose PlotSpan If…</h3>
+          <p>You bid fencing, landscaping, gravel/asphalt driveways, concrete flatwork, turf/sod, or seasonal snow removal and want to go from street address → net workable area (minus house/pool cutouts) → itemized material quantities → branded US Letter/A4 Client Quote PDF in 60 seconds with zero ads.</p>
+        </div>
+        <div class="card">
+          <h3>Choose a Parcel-GIS or Walking GPS App If…</h3>
+          <p>You need US-only county tax-assessor parcel overlays for hunting research, or you are walking unpaved forest trails under canopy where satellite imagery does not show the path. (PlotSpan v1.0.0 intentionally focuses on crisp satellite pin drawing rather than background GPS walking or legal cadastral lines.)</p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div>
+        <a href="https://paycyl-hq.github.io/">Paycyl HQ</a>
+        <a href="../marketing.html">PlotSpan Overview</a>
+        <a href="./satellite-fence-gravel-concrete-takeoff-guide.html">Contractor Takeoff Guide</a>
+        <a href="../index.html">Support &amp; Privacy</a>
+      </div>
+      <div>&copy; 2026 Paycyl HQ · <a href="mailto:abonnenapp@gmail.com">abonnenapp@gmail.com</a></div>
+    </footer>
+  </div>
+</body>
+</html>

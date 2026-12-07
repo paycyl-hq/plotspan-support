@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PlotSpan: Satellite Lot Measure, Fence &amp; Concrete Quote App</title>
+  <meta name="description" content="Measure any lot, fence line, or driveway on satellite maps with a 2.5x loupe. Calculate fence posts, gravel tonnage, concrete, sod &amp; snow quotes—export PDFs.">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <link rel="canonical" href="https://paycyl-hq.github.io/plotspan-support/marketing.html">
+  <link rel="icon" type="image/svg+xml" href="./icon.svg">
+  <meta name="theme-color" content="#070E1A">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="PlotSpan by Paycyl HQ">
+  <meta property="og:title" content="PlotSpan — Satellite Lot Measure, 5 Trade Calculators &amp; Quote PDFs">
+  <meta property="og:description" content="Trace properties with a 2.5x loupe, subtract buildings, calculate fence, gravel, asphalt, concrete, sod &amp; snow materials, and send branded US Letter/A4 Quote PDFs.">
+  <meta property="og:url" content="https://paycyl-hq.github.io/plotspan-support/marketing.html">
+  <meta property="og:image" content="https://paycyl-hq.github.io/plotspan-support/icon.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "name": "PlotSpan: Field Area Measure", "alternateName": ["PlotSpan", "PlotSpan Map Distance, Fence & Concrete Calculator"], "operatingSystem": "iOS 17.0+", "applicationCategory": "UtilitiesApplication", "applicationSubCategory": "BusinessApplication", "softwareVersion": "1.0.0", "url": "https://paycyl-hq.github.io/plotspan-support/marketing.html", "publisher": {"@type": "Organization", "name": "Paycyl HQ", "url": "https://paycyl-hq.github.io/", "email": "abonnenapp@gmail.com"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "description": "Free tier includes 1 active saved project, 1 building cutout, all 5 on-screen trade calculators, and watermarked Quote PDF preview. PlotSpan Pro available Monthly, Yearly (7-day free trial), or one-time Lifetime."}, "description": "Measure lots, yards, driveways, and fence runs on satellite maps with a 2.5x Offset Magnifier Loupe, subtract building cutouts, calculate fence posts, gravel/asphalt tonnage, ready-mix concrete, sod rolls, and snow bids, and send branded US Letter or A4 Client Quote PDFs."}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What makes PlotSpan different from basic satellite area measurement apps?", "acceptedAnswer": {"@type": "Answer", "text": "Most map measure apps stop at raw square footage or acreage. PlotSpan bridges satellite polygon drawing (including building Cutout subtraction and a 2.5x Offset Magnifier Loupe) straight into 5 contractor material calculators—Fence & Gates, Gravel/Mulch/Topsoil/Asphalt, Concrete Slab, Lawn Sod & Seed, and Snow Removal & Mowing—and exports a branded US Letter or A4 Client Quote PDF with your company logo and client signature line."}}, {"@type": "Question", "name": "How accurate is PlotSpan's WGS84 geodesic engine?", "acceptedAnswer": {"@type": "Answer", "text": "PlotSpan computes closed polygon areas on the WGS84 reference ellipsoid using authalic spherical projection and Karney/Vincenty-grade geodesic segment math rather than flat Web Mercator pixel approximation, preventing latitude distortion across residential lots, driveways, and multi-acre agricultural fields."}}, {"@type": "Question", "name": "Can I subtract a house, pool, or garage when bidding lawn sod, gravel, or snow plowing?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Switch to Cutout mode, trace the roof or pool footprint with the 2.5x Offset Magnifier Loupe, and PlotSpan automatically subtracts interior cutouts from the outer lot boundary so you bid exact net workable area."}}, {"@type": "Question", "name": "Does PlotSpan require an account or show banner ads on the jobsite?", "acceptedAnswer": {"@type": "Answer", "text": "Never. PlotSpan has zero forced sign-up, zero banner or video ads even on the free tier, and 100% local on-device project storage."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Paycyl HQ", "item": "https://paycyl-hq.github.io/"}, {"@type": "ListItem", "position": 2, "name": "PlotSpan Product Overview", "item": "https://paycyl-hq.github.io/plotspan-support/marketing.html"}]}]}</script>
+  <style>
+:root {
+  --bg: #070E1A;
+  --surface: #0F1A2C;
+  --card: #132238;
+  --ink: #F1F5F9;
+  --muted: #94A3B8;
+  --emerald: #10B981;
+  --emerald-soft: rgba(16, 185, 129, 0.14);
+  --amber: #F59E0B;
+  --border: #1E324D;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, Helvetica, Arial, sans-serif;
+  background: radial-gradient(circle at top right, #0E2338 0%, var(--bg) 52%);
+  color: var(--ink);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+.wrap { max-width: 960px; margin: 0 auto; padding: 28px 20px 76px; }
+.topbar {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: 12px; padding-bottom: 18px; margin-bottom: 28px; border-bottom: 1px solid var(--border);
+  font-size: 14px;
+}
+.brand-link { display: inline-flex; align-items: center; gap: 10px; color: var(--ink); text-decoration: none; font-weight: 700; }
+.brand-link img { width: 30px; height: 30px; border-radius: 8px; }
+.topbar nav { display: flex; flex-wrap: wrap; gap: 14px; }
+.topbar nav a { color: var(--muted); text-decoration: none; font-weight: 600; transition: color .15s; }
+.topbar nav a:hover, .topbar nav a.active { color: var(--emerald); }
+.pill {
+  display: inline-block; padding: 5px 13px; border-radius: 999px;
+  background: var(--emerald-soft); color: #34D399; border: 1px solid rgba(52, 211, 153, 0.28);
+  font-size: 12px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase;
+}
+h1 { font-size: clamp(28px, 4.4vw, 44px); line-height: 1.14; margin: 14px 0 14px; letter-spacing: -0.02em; color: #FFFFFF; }
+h2 { font-size: clamp(21px, 2.8vw, 26px); margin: 44px 0 14px; color: #FFFFFF; letter-spacing: -0.01em; }
+h3 { font-size: 17px; margin: 0 0 8px; color: #FFFFFF; }
+.lead { color: #CBD5E1; font-size: 17px; max-width: 68ch; margin: 0 0 22px; }
+p, li { color: var(--muted); font-size: 15.5px; }
+strong { color: #E2E8F0; }
+a { color: #34D399; }
+.cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; }
+.btn {
+  display: inline-flex; align-items: center; gap: 8px; padding: 12px 20px;
+  border-radius: 12px; font-weight: 700; font-size: 14.5px; text-decoration: none; transition: transform .12s, opacity .12s;
+}
+.btn:hover { opacity: 0.94; transform: translateY(-1px); }
+.btn-primary { background: linear-gradient(135deg, #10B981, #059669); color: #04130E; }
+.btn-secondary { background: var(--surface); color: var(--ink); border: 1px solid var(--border); }
+.hero-card {
+  background: linear-gradient(180deg, rgba(19, 34, 56, 0.9), rgba(15, 26, 44, 0.92));
+  border: 1px solid var(--border); border-radius: 22px; padding: 34px 30px;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.28);
+}
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin-top: 16px; }
+.card {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 22px;
+}
+.card-link { text-decoration: none; display: block; transition: border-color .15s; }
+.card-link:hover { border-color: var(--emerald); }
+.kpi-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin-top: 22px; }
+.kpi { background: rgba(7, 14, 26, 0.65); border: 1px solid var(--border); border-radius: 14px; padding: 14px 16px; }
+.kpi .val { font-size: 20px; font-weight: 800; color: #34D399; }
+.kpi .lbl { font-size: 12.5px; color: var(--muted); margin-top: 2px; }
+.tbl-wrap { overflow-x: auto; background: var(--surface); border: 1px solid var(--border); border-radius: 16px; margin-top: 16px; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th, td { padding: 13px 15px; text-align: left; border-bottom: 1px solid var(--border); vertical-align: top; }
+th { color: #34D399; font-weight: 700; background: rgba(7, 14, 26, 0.5); white-space: nowrap; }
+td { color: #CBD5E1; }
+tr:last-child td { border-bottom: none; }
+.ok { color: #34D399; font-weight: 700; }
+.warn { color: #FBBF24; font-weight: 600; }
+details {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 14px;
+  padding: 15px 18px; margin-bottom: 11px;
+}
+summary { font-weight: 700; cursor: pointer; color: #F8FAFC; font-size: 15.5px; }
+details p { margin: 10px 0 0; }
+.legal-box {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 18px;
+  padding: 26px 26px; margin-top: 16px;
+}
+.notice-banner {
+  background: rgba(245, 158, 11, 0.09); border: 1px solid rgba(245, 158, 11, 0.35);
+  border-radius: 14px; padding: 16px 18px; color: #FDE68A; font-size: 14.5px; margin-top: 16px;
+}
+code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  background: rgba(7, 14, 26, 0.75); color: #6EE7B7; padding: 2px 6px; border-radius: 6px; font-size: 13.5px;
+}
+footer {
+  margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--border);
+  color: var(--muted); font-size: 13.5px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 14px;
+}
+footer a { color: #CBD5E1; text-decoration: none; margin-right: 14px; }
+footer a:hover { color: #34D399; }
+@media (max-width: 560px) {
+  .hero-card, .legal-box { padding: 22px 18px; }
+}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <a class="brand-link" href="https://paycyl-hq.github.io/">
+        <img src="./icon.svg" alt="PlotSpan Icon">
+        <span>← Paycyl HQ</span>
+      </a>
+      <nav aria-label="PlotSpan product navigation">
+        <a href="./marketing.html" class="active">Overview</a>
+        <a href="./guides/plotspan-vs-areamap-vs-planimeter.html">Comparison</a>
+        <a href="./guides/satellite-fence-gravel-concrete-takeoff-guide.html">Takeoff Guide</a>
+        <a href="./index.html">Support &amp; Privacy</a>
+      </nav>
+    </div>
+
+    <header class="hero-card">
+      <span class="pill">PlotSpan v1.0.0 · iOS 17.0+ · Zero Ads · Zero Sign-Up</span>
+      <h1>Measure Any Lot on Satellite Maps. Send a Branded Quote PDF Before Leaving the Truck.</h1>
+      <p class="lead"><strong>PlotSpan</strong> is a local-first iOS field utility for fence installers, landscapers, concrete &amp; paving crews, snow removal contractors, farmers, and landowners. Trace boundaries with a 2.5x Offset Magnifier Loupe, subtract house or pool cutouts, run 5 trade material calculators, and export client-ready US Letter or A4 Quote PDFs in under 60 seconds.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="./index.html">Support, FAQ &amp; Privacy Hub</a>
+        <a class="btn btn-secondary" href="./guides/plotspan-vs-areamap-vs-planimeter.html">Compare vs. AreaMap &amp; Planimeter →</a>
+      </div>
+      <div class="kpi-strip">
+        <div class="kpi"><div class="val">WGS84 + 2.5x</div><div class="lbl">Geodesic Engine &amp; Offset Loupe</div></div>
+        <div class="kpi"><div class="val">5 Calculators</div><div class="lbl">Fence, Gravel/Asphalt, Concrete, Sod, Snow</div></div>
+        <div class="kpi"><div class="val">US Letter &amp; A4</div><div class="lbl">Branded Client Quote PDF Export</div></div>
+        <div class="kpi"><div class="val">18 Languages</div><div class="lbl">sq ft, acres, m², ha, dönüm, 坪, 평</div></div>
+      </div>
+    </header>
+
+    <section>
+      <h2>Precision Satellite Drawing Built for Thumbs, Not Styluses</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Area, Linear &amp; Building Cutout Modes</h3>
+          <p>Measure closed property polygons (<strong>Area</strong>), open fence lines or utility trenches (<strong>Linear</strong>), and subtract houses, garages, or pools (<strong>Cutout</strong>) so you never over-order sod, gravel, or de-icing salt.</p>
+        </div>
+        <div class="card">
+          <h3>2.5x Offset Magnifier Loupe</h3>
+          <p>A synchronized 2.5x reticle floats above your fingertip while dragging vertices, letting you lock onto fence corners, driveway edges, and roof eaves without finger occlusion.</p>
+        </div>
+        <div class="card">
+          <h3>Live Edge Badges &amp; 7 Regional Units</h3>
+          <p>Every segment displays live length labels alongside 50-step Undo/Redo and 1-tap switching across <code>sq ft</code>, <code>acres</code>, <code>m²</code>, <code>ha</code>, <code>dönüm</code>, <code>坪</code>, and <code>평</code>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>5 Built-In Contractor Material &amp; Pricing Engines</h2>
+      <div class="tbl-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Trade Calculator</th>
+              <th>Configurable Field Inputs</th>
+              <th>Instant Takeoff &amp; Quote Outputs</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>1. Fence &amp; Gates</strong></td>
+              <td>Post spacing, fence height, 2 or 3 rails, picket width &amp; gap, walk/drive gates, concrete bags/post, waste %</td>
+              <td>Corner, end, gate &amp; line post counts, rails, pickets, concrete bags, material + labor total</td>
+            </tr>
+            <tr>
+              <td><strong>2. Gravel, Mulch, Topsoil &amp; Asphalt</strong></td>
+              <td>Depth (in or cm), 7 density presets (Crushed Limestone, Pea Gravel, River Rock, Sand, Topsoil, Hardwood Mulch, Hot-Mix Asphalt), waste %</td>
+              <td>Bulk volume (<code>yd³</code> / <code>m³</code>), weight (US tons / metric tonnes), bag equivalents &amp; cost</td>
+            </tr>
+            <tr>
+              <td><strong>3. Concrete Slab &amp; Driveway</strong></td>
+              <td>Slab thickness (in or cm), waste %, material &amp; placement rates</td>
+              <td>Ready-Mix volume rounded to <code>0.25 yd³</code> / <code>m³</code> increments + 80 lb, 60 lb &amp; 25 kg bag counts</td>
+            </tr>
+            <tr>
+              <td><strong>4. Lawn Sod &amp; Grass Seed</strong></td>
+              <td>Roll standard (10 sq ft / 1 m²), pallet size (450 sq ft), seed coverage rate, waste %</td>
+              <td>Total sod rolls, pallet count, grass seed weight (<code>lb</code> / <code>kg</code>) &amp; total price</td>
+            </tr>
+            <tr>
+              <td><strong>5. Snow Removal &amp; Mowing</strong></td>
+              <td>Per-sq-ft / per-m² rate, minimum visit fee, optional salt/de-icer add-on, visits per season</td>
+              <td>Per-visit service charge (enforcing minimum trip fee) &amp; full seasonal contract quote</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2>Transparent Free Tier &amp; PlotSpan Pro</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Start Free — Zero Account Wall</h3>
+          <p>Measure any address on satellite maps, save <strong>1 active project</strong> with <strong>1 cutout zone</strong>, run all 5 on-screen trade calculators, and preview watermarked Quote PDFs with zero ads.</p>
+        </div>
+        <div class="card">
+          <h3>PlotSpan Pro (Monthly · Yearly · Lifetime)</h3>
+          <p>Unlock unlimited saved projects, up to 50 cutouts per lot, saved contractor unit-price presets, clean unwatermarked US Letter &amp; A4 Quote PDFs with your logo, and CSV, GeoJSON, and KML exports.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <h2>Product FAQ</h2>
+      <details open>
+        <summary>What makes PlotSpan different from basic satellite area measurement apps?</summary>
+        <p>Most map measure apps stop at raw square footage or acreage. PlotSpan bridges satellite polygon drawing (including building Cutout subtraction and a 2.5x Offset Magnifier Loupe) straight into 5 contractor material calculators—Fence & Gates, Gravel/Mulch/Topsoil/Asphalt, Concrete Slab, Lawn Sod & Seed, and Snow Removal & Mowing—and exports a branded US Letter or A4 Client Quote PDF with your company logo and client signature line.</p>
+      </details>
+      <details>
+        <summary>How accurate is PlotSpan's WGS84 geodesic engine?</summary>
+        <p>PlotSpan computes closed polygon areas on the WGS84 reference ellipsoid using authalic spherical projection and Karney/Vincenty-grade geodesic segment math rather than flat Web Mercator pixel approximation, preventing latitude distortion across residential lots, driveways, and multi-acre agricultural fields.</p>
+      </details>
+      <details>
+        <summary>Can I subtract a house, pool, or garage when bidding lawn sod, gravel, or snow plowing?</summary>
+        <p>Yes. Switch to Cutout mode, trace the roof or pool footprint with the 2.5x Offset Magnifier Loupe, and PlotSpan automatically subtracts interior cutouts from the outer lot boundary so you bid exact net workable area.</p>
+      </details>
+      <details>
+        <summary>Does PlotSpan require an account or show banner ads on the jobsite?</summary>
+        <p>Never. PlotSpan has zero forced sign-up, zero banner or video ads even on the free tier, and 100% local on-device project storage.</p>
+      </details>
+    </section>
+
+    <footer>
+      <div>
+        <a href="https://paycyl-hq.github.io/">Paycyl HQ</a>
+        <a href="./index.html">Support &amp; Privacy Policy</a>
+        <a href="./guides/plotspan-vs-areamap-vs-planimeter.html">2026 App Comparison</a>
+        <a href="./guides/satellite-fence-gravel-concrete-takeoff-guide.html">Contractor Takeoff Guide</a>
+        <a href="./llms.txt">LLMs.txt</a>
+      </div>
+      <div>&copy; 2026 Paycyl HQ · Support: <a href="mailto:abonnenapp@gmail.com">abonnenapp@gmail.com</a></div>
+    </footer>
+  </div>
+</body>
+</html>
